@@ -39,24 +39,10 @@ export const deputySquad2: TeamMember = {
   image: asset('/avatars/gorizont3.png'),
 };
 
-export const archie: TeamMember = {
-  name: 'Денис Горбунов',
-  callsign: 'Арчи',
-  image: asset('/avatars/ganza3.png'),
-};
-
-export const squad1Sergeant = archie;
-
 export const shershen: TeamMember = {
   name: 'Ярослав Цветков',
   callsign: 'Шершень',
   image: asset('/avatars/shershen2.png'),
-};
-
-export const yozhik: TeamMember = {
-  name: 'Александр Бровкин',
-  callsign: 'Ёжик',
-  image: asset('/avatars/yozhik.png'),
 };
 
 export const narkoz: TeamMember = {
@@ -96,6 +82,8 @@ export const matros: TeamMember = {
   callsign: 'Матрос',
   image: asset('/avatars/matros.png'),
 };
+
+export const squad1Sergeant = matros;
 
 export const molchun: TeamMember = {
   name: 'Алексей Петухов',
@@ -146,7 +134,7 @@ export const homeSquads: {
     title: '1 звено',
     rows: [
       { duty: 'Заместитель командира', member: radar, specialty: 'Связист' },
-      { duty: 'Старшина', member: archie, specialty: 'Марксман' },
+      { duty: 'Старшина', member: squad1Sergeant, specialty: 'Штурмовик' },
     ],
   },
   {
@@ -162,9 +150,8 @@ export const commanderSpecialtyHome = 'Штурмовик';
 
 export const teamSquad1Slots: TeamSlot[] = [
   { member: commander, specialty: 'Штурмовик', duty: 'Командир' },
-  { member: matros, specialty: 'Штурмовик' },
+  { member: squad1Sergeant, specialty: 'Штурмовик', duty: 'Старшина' },
   { member: skinuha, specialty: 'Штурмовик' },
-  { member: archie, specialty: 'Марксман', duty: 'Старшина' },
   { member: shershen, specialty: 'Снайпер' },
   { member: goblin, specialty: 'Пулемётчик' },
   { member: ovod, specialty: 'Сапёр' },
@@ -173,7 +160,6 @@ export const teamSquad1Slots: TeamSlot[] = [
 
 export const teamSquad2Slots: TeamSlot[] = [
   { member: deputySquad2, specialty: 'Сапёр', duty: 'Замком' },
-  { member: yozhik, specialty: 'Пулемётчик' },
   { member: demon, specialty: 'Гранатомётчик' },
   { member: ryzhiy, specialty: 'Марксман', duty: 'Старшина' },
 ];
@@ -189,15 +175,8 @@ export const teamZvenoRowSpecialtyOrder: string[] = [
   'Медик',
 ];
 
-export const maloy: TeamMember = {
-  name: 'Сергей Бровкин',
-  callsign: 'Малой',
-  image: asset('/avatars/maloy.png'),
-};
-
 export const teamReserveSlots: TeamSlot[] = [
   { member: valka, specialty: 'Штурмовик' },
-  { member: maloy, specialty: 'Штурмовик' },
   { member: muravey, specialty: 'Штурмовик 2-го звена' },
   { member: molchun, specialty: 'Штурмовик' },
   { member: ket, specialty: 'Медик' },
@@ -241,7 +220,7 @@ export const teamRecruitSlots: TeamSlot[] = [
   { member: veles, specialty: 'Гранатомётчик 1-го звена' },
   { member: recruitNota, specialty: 'Снайпер 2-го звена' },
   { member: recruitArmizonov, specialty: 'Штурмовик 2-го звена' },
-  { member: recruitShchuka, specialty: 'Штурмовик 2-го звена' },
+  { member: recruitShchuka, specialty: 'Марксман 2-го звена' },
   { member: recruitDzhin, specialty: 'Штурмовик 1-го звена' },
   { member: recruitFoma, specialty: 'Штурмовик 2-го звена' },
 ];

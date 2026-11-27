@@ -18,9 +18,9 @@ export const contacts = [
   },
   {
     role: 'Старшина',
-    name: 'Денис Горбунов',
-    callsign: 'Арчи',
-    social: 'vk.com/denoson',
-    image: asset('/avatars/ganza3.png'),
+    name: 'Юрий Игнатев',
+    callsign: 'Матрос',
+    social: 'vk.ru/yuri_ignatiev',
+    image: asset('/avatars/matros.png'),
   },
 ];
