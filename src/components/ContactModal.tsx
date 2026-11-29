@@ -39,17 +39,24 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
                   </span>
                 </div>
                 <p className="text-xs text-stone-400">{contact.role}</p>
-                <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="text-xs text-grom-olive-light hover:underline">
+                {contact.phone && (
+                  <a href={`tel:${contact.phone.replace(/[\s()-]/g, '')}`} className="text-xs text-stone-300 hover:text-grom-olive-light">
+                    {contact.phone}
+                  </a>
+                )}
+                <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="text-xs text-grom-olive-light hover:underline block">
                   {contact.social}
                 </a>
               </div>
               <div className="flex space-x-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                <button className="p-2 bg-blue-600/20 text-blue-500 rounded-full hover:bg-blue-600 hover:text-white transition-colors">
+                <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="p-2 bg-blue-600/20 text-blue-500 rounded-full hover:bg-blue-600 hover:text-white transition-colors">
                   <MessageCircle size={18} />
-                </button>
-                <button className="p-2 bg-green-600/20 text-green-500 rounded-full hover:bg-green-600 hover:text-white transition-colors">
-                  <Phone size={18} />
-                </button>
+                </a>
+                {contact.phone && (
+                  <a href={`tel:${contact.phone.replace(/[\s()-]/g, '')}`} className="p-2 bg-green-600/20 text-green-500 rounded-full hover:bg-green-600 hover:text-white transition-colors">
+                    <Phone size={18} />
+                  </a>
+                )}
               </div>
             </div>
           ))}
@@ -57,7 +64,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
         
         <div className="mt-6 pt-6 border-t border-stone-800 text-center">
             <p className="text-xs text-stone-500">
-              Или пишите на почту: <span className="text-grom-olive-light">recruit@hsk-grom.ru</span>
+              Или пишите на почту: <a href="mailto:MaxGorm-77@yandex.ru" className="text-grom-olive-light hover:underline">MaxGorm-77@yandex.ru</a>
             </p>
         </div>
       </div>

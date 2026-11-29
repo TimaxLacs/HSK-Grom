@@ -6,7 +6,6 @@ import Team from './pages/Team';
 import Recruiting from './pages/Recruiting';
 import Gallery from './pages/Gallery';
 import Charter from './pages/Charter';
-import Training from './pages/Training';
 import Articles from './pages/Articles';
 
 function App() {
@@ -18,7 +17,6 @@ function App() {
         <Route path="join" element={<Recruiting />} />
         <Route path="gallery" element={<Gallery />} />
         <Route path="charter" element={<Charter />} />
-        <Route path="training" element={<Training />} />
         <Route path="articles" element={<Articles />} />
       </Route>
     </Routes>

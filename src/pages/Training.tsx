@@ -4,6 +4,7 @@ import { FileText, BookOpen, ChevronDown, Shield, Crosshair, Heart, Sword, Award
 import { manualSections } from '../data/manualImages';
 import type { ManualImage } from '../data/manualImages';
 import Lightbox from '../components/Lightbox';
+import { asset } from '../utils/asset';
 
 interface SectionProps {
   title: string;
@@ -162,7 +163,7 @@ const Training = () => {
               </div>
             </div>
             <a 
-              href="/Методичка-1.docx"
+              href={asset('/Методичка-1.docx')}
               download
               className="whitespace-nowrap bg-grom-olive hover:bg-grom-olive-dark text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-lg flex items-center space-x-2"
             >
@@ -200,7 +201,6 @@ const Training = () => {
                   они используют снаряжение и экипировку в чёрных цветах.
                 </p>
               </div>
-              <ImageGrid images={getSectionImages('1')} onImageClick={setLightboxImage} />
             </div>
           </Section>
 
@@ -344,11 +344,11 @@ const Training = () => {
                 </p>
                 <div className="grid grid-cols-2 gap-3 mt-4">
                   <div className="bg-stone-800 rounded-lg p-2">
-                     <img src="/manual-images/sections/section-3-04.jpeg" onClick={() => setLightboxImage("/manual-images/sections/section-3-04.jpeg")} className="w-full h-auto rounded cursor-pointer" alt="ВКПО" />
+                     <img src={asset("/manual-images/sections/section-3-04.jpeg")} onClick={() => setLightboxImage(asset("/manual-images/sections/section-3-04.jpeg"))} className="w-full h-auto rounded cursor-pointer" alt="ВКПО" />
                      <p className="text-center text-xs text-stone-400 mt-2">ВКПО основного состава</p>
                   </div>
                    <div className="bg-stone-800 rounded-lg p-2">
-                     <img src="/manual-images/sections/section-3-05.jpeg" onClick={() => setLightboxImage("/manual-images/sections/section-3-05.jpeg")} className="w-full h-auto rounded cursor-pointer" alt="ВКПО схема" />
+                     <img src={asset("/manual-images/sections/section-3-05.jpeg")} onClick={() => setLightboxImage(asset("/manual-images/sections/section-3-05.jpeg"))} className="w-full h-auto rounded cursor-pointer" alt="ВКПО схема" />
                      <p className="text-center text-xs text-stone-400 mt-2">ВКПО схема</p>
                   </div>
                 </div>
@@ -432,7 +432,6 @@ const Training = () => {
                 </ul>
               </div>
 
-              <ImageGrid images={getSectionImages('3')} onImageClick={setLightboxImage} />
             </div>
           </Section>
 
@@ -480,9 +479,6 @@ const Training = () => {
                     </div>
                   ))}
                 </div>
-                <div className="mt-4">
-                  <ImageGrid images={getSectionImages('4').slice(0, 10)} onImageClick={setLightboxImage} />
-                </div>
               </div>
 
               {/* АППГ */}
@@ -505,7 +501,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">1. Рация</span>
                       <p className="text-xs text-stone-400 mb-2">Baofeng BF888S (новобранцы) / Baofeng UR-5V (основной состав)</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/radio.png" alt="Рация" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/radio.png")} alt="Рация" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
 
                   {/* Монокуляры и бинокли */}
@@ -515,8 +511,8 @@ const Training = () => {
                       <p className="text-xs text-stone-400 mb-2">Оптические приборы для наблюдения за удалёнными объектами</p>
                     </div>
                     <div className="grid grid-cols-2 gap-2 mt-auto">
-                       <InlineImage src="/manual-images/inline/monocular.png" alt="Монокуляр" onClick={setLightboxImage} className="h-32" />
-                       <InlineImage src="/manual-images/inline/binoculars.png" alt="Бинокль" onClick={setLightboxImage} className="h-32" />
+                       <InlineImage src={asset("/manual-images/inline/monocular.png")} alt="Монокуляр" onClick={setLightboxImage} className="h-32" />
+                       <InlineImage src={asset("/manual-images/inline/binoculars.png")} alt="Бинокль" onClick={setLightboxImage} className="h-32" />
                     </div>
                   </div>
 
@@ -526,7 +522,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">3. Крюк-кошка</span>
                       <p className="text-xs text-stone-400 mb-2">Для сдёргивания растяжек, подъёма грузов, эвакуации и преодоления препятствий</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/hook.png" alt="Крюк-кошка" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/hook.png")} alt="Крюк-кошка" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
 
                   {/* Фонарь на шлем */}
@@ -535,7 +531,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">4. Фонарь на шлем</span>
                       <p className="text-xs text-stone-400 mb-2">Компактное осветительное устройство (белый, красный, зелёный, ИК-режим)</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/helmet-light.png" alt="Фонарь на шлем" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/helmet-light.png")} alt="Фонарь на шлем" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
 
                   {/* Тактический маячок */}
@@ -544,7 +540,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">5. Тактический маячок</span>
                       <p className="text-xs text-stone-400 mb-2">Для идентификации «свой-чужой» и обозначения позиций</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/beacon.png" alt="Маячок" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/beacon.png")} alt="Маячок" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
 
                   {/* ХИС */}
@@ -553,7 +549,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">6. ХИС</span>
                       <p className="text-xs text-stone-400 mb-2">Химический источник света — автономный свет без батареек</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/chemlight.png" alt="ХИС" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/chemlight.png")} alt="ХИС" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
 
                   {/* Страховочный карабин */}
@@ -562,7 +558,7 @@ const Training = () => {
                       <span className="text-grom-olive-light font-bold block mb-1">7. Страховочный карабин</span>
                       <p className="text-xs text-stone-400 mb-2">Соединительный элемент для работы на высоте</p>
                     </div>
-                    <InlineImage src="/manual-images/inline/carabiner.png" alt="Карабин" onClick={setLightboxImage} className="mt-auto h-48" />
+                    <InlineImage src={asset("/manual-images/inline/carabiner.png")} alt="Карабин" onClick={setLightboxImage} className="mt-auto h-48" />
                   </div>
                 </div>
               </div>
@@ -595,7 +591,7 @@ const Training = () => {
                     <li>M4 CQBR (металл)</li>
                     <li>M4 PJ silent short (металл)</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/m4.png" alt="М-серия" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/m4.png")} alt="М-серия" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* Пистолеты */}
@@ -608,7 +604,7 @@ const Training = () => {
                     <li>Glock 19 Gen 3 (Green gas)</li>
                     <li>G18C Metal gear box (AEG)</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/glock.png" alt="Glock" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/glock.png")} alt="Glock" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* Снайперские */}
@@ -620,7 +616,7 @@ const Training = () => {
                     <li>Snow Wolf L96A1 spring BK</li>
                     <li>L115A3 с фальш магазином OD</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/awp.png" alt="AWP" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/awp.png")} alt="AWP" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* Пулемёты */}
@@ -631,7 +627,7 @@ const Training = () => {
                     <li>М60</li>
                     <li>Mk.46 (пластик / металл)</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/m249.png" alt="M249" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/m249.png")} alt="M249" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* Дробовики */}
@@ -642,7 +638,7 @@ const Training = () => {
                     <li>Remington M870 short</li>
                     <li>Remington M870</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/shotgun.png" alt="Shotgun" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/shotgun.png")} alt="Shotgun" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* ПП */}
@@ -652,7 +648,7 @@ const Training = () => {
                     <li>MP5К</li>
                     <li>MP5J</li>
                   </ul>
-                  <InlineImage src="/manual-images/inline/mp5.png" alt="MP5" onClick={setLightboxImage} className="mt-3 h-48" />
+                  <InlineImage src={asset("/manual-images/inline/mp5.png")} alt="MP5" onClick={setLightboxImage} className="mt-3 h-48" />
                 </div>
 
                 {/* Гранатомёты */}
@@ -667,10 +663,10 @@ const Training = () => {
                     <li>М-32 «Милкор» MGL</li>
                   </ul>
                   <div className="grid grid-cols-2 gap-2">
-                    <InlineImage src="/manual-images/inline/gl-1.png" alt="Гранатомет 1" onClick={setLightboxImage} className="h-32" />
-                    <InlineImage src="/manual-images/inline/gl-2.png" alt="Гранатомет 2" onClick={setLightboxImage} className="h-32" />
-                    <InlineImage src="/manual-images/inline/gl-3.png" alt="Гранатомет 3" onClick={setLightboxImage} className="h-32" />
-                    <InlineImage src="/manual-images/inline/gl-4.png" alt="Гранатомет 4" onClick={setLightboxImage} className="h-32" />
+                    <InlineImage src={asset("/manual-images/inline/gl-1.png")} alt="Гранатомет 1" onClick={setLightboxImage} className="h-32" />
+                    <InlineImage src={asset("/manual-images/inline/gl-2.png")} alt="Гранатомет 2" onClick={setLightboxImage} className="h-32" />
+                    <InlineImage src={asset("/manual-images/inline/gl-3.png")} alt="Гранатомет 3" onClick={setLightboxImage} className="h-32" />
+                    <InlineImage src={asset("/manual-images/inline/gl-4.png")} alt="Гранатомет 4" onClick={setLightboxImage} className="h-32" />
                   </div>
                 </div>
 
@@ -685,10 +681,10 @@ const Training = () => {
                     <li>М-57 «Кликер»</li>
                   </ul>
                   <div className="grid grid-cols-2 gap-2">
-                     <InlineImage src="/manual-images/inline/mortar-1.png" alt="Миномет 1" onClick={setLightboxImage} className="h-32" />
-                     <InlineImage src="/manual-images/inline/mortar-2.png" alt="Миномет 2" onClick={setLightboxImage} className="h-32" />
+                     <InlineImage src={asset("/manual-images/inline/mortar-1.png")} alt="Миномет 1" onClick={setLightboxImage} className="h-32" />
+                     <InlineImage src={asset("/manual-images/inline/mortar-2.png")} alt="Миномет 2" onClick={setLightboxImage} className="h-32" />
                      <div className="col-span-2">
-                        <InlineImage src="/manual-images/inline/mortar-3.png" alt="Миномет 3" onClick={setLightboxImage} className="h-32" />
+                        <InlineImage src={asset("/manual-images/inline/mortar-3.png")} alt="Миномет 3" onClick={setLightboxImage} className="h-32" />
                      </div>
                   </div>
                 </div>
@@ -715,11 +711,11 @@ const Training = () => {
                       <li>• «Пионер» / «Яблоко» / «Егерь»</li>
                     </ul>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                      <InlineImage src="/manual-images/inline/grenade-1.png" alt="Граната 1" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/grenade-2.png" alt="Граната 2" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/grenade-3.png" alt="Граната 3" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/grenade-4.png" alt="Граната 4" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/grenade-5.png" alt="Граната 5" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/grenade-1.png")} alt="Граната 1" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/grenade-2.png")} alt="Граната 2" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/grenade-3.png")} alt="Граната 3" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/grenade-4.png")} alt="Граната 4" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/grenade-5.png")} alt="Граната 5" onClick={setLightboxImage} className="h-32" />
                     </div>
                   </div>
 
@@ -734,12 +730,12 @@ const Training = () => {
                       <li>• МОН-50 «Рубеж»</li>
                     </ul>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                      <InlineImage src="/manual-images/inline/mine-1.png" alt="Мина 1" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/mine-2.png" alt="Мина 2" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/mine-3.png" alt="Мина 3" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/mine-4.png" alt="Мина 4" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/mine-5.png" alt="Мина 5" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/mine-6.png" alt="Мина 6" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-1.png")} alt="Мина 1" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-2.png")} alt="Мина 2" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-3.png")} alt="Мина 3" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-4.png")} alt="Мина 4" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-5.png")} alt="Мина 5" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/mine-6.png")} alt="Мина 6" onClick={setLightboxImage} className="h-32" />
                     </div>
                   </div>
 
@@ -753,11 +749,11 @@ const Training = () => {
                       <li>• ДЦ-Smoking fountain</li>
                     </ul>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                      <InlineImage src="/manual-images/inline/smoke-1.png" alt="Дым 1" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/smoke-2.png" alt="Дым 2" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/smoke-3.png" alt="Дым 3" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/smoke-4.png" alt="Дым 4" onClick={setLightboxImage} className="h-32" />
-                      <InlineImage src="/manual-images/inline/smoke-5.png" alt="Дым 5" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/smoke-1.png")} alt="Дым 1" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/smoke-2.png")} alt="Дым 2" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/smoke-3.png")} alt="Дым 3" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/smoke-4.png")} alt="Дым 4" onClick={setLightboxImage} className="h-32" />
+                      <InlineImage src={asset("/manual-images/inline/smoke-5.png")} alt="Дым 5" onClick={setLightboxImage} className="h-32" />
                     </div>
                   </div>
 

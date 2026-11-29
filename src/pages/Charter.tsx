@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { FileDown } from 'lucide-react';
 import { AccordionItem } from '../components/Accordion';
+import { asset } from '../utils/asset';
 
 const Charter = () => {
   const [openSection, setOpenSection] = useState<string | null>('about');
@@ -14,7 +16,7 @@ const Charter = () => {
       {/* Header */}
       <section className="relative h-[40vh] md:h-[50vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-black/60 z-10" />
-        <div className="absolute inset-0 bg-[url('/team-forest.jpg')] bg-cover bg-center opacity-70 animate-kenburns" />
+        <div className="absolute inset-0 bg-cover bg-center opacity-70 animate-kenburns" style={{backgroundImage: `url(${asset('/team-forest.jpg')})`}} />
         
         <div className="relative z-20 text-center px-4">
           <motion.h1 
@@ -30,7 +32,7 @@ const Charter = () => {
             transition={{ delay: 0.2 }}
             className="text-stone-300 text-sm mb-4"
           >
-            Дата создания: 24.11.24 г. · Дата редактирования: 17.12.25 г.
+            Актуальная редакция — в официальном DOCX ниже · Ранее: создание 24.11.24 г., редакция 17.12.25 г.
           </motion.p>
           <motion.div 
             initial={{ opacity: 0 }}
@@ -43,6 +45,20 @@ const Charter = () => {
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-30 bg-stone-900 border border-stone-800 rounded-t-xl p-8 shadow-2xl min-h-[60vh]">
         
+        <div className="mb-6 p-5 bg-grom-bg border border-grom-olive/35 rounded-xl">
+          <a
+            href={asset('/Ustav-2.docx')}
+            download
+            className="inline-flex w-full items-center justify-center gap-3 rounded-none border-2 border-grom-olive bg-grom-olive/90 px-5 py-4 text-center font-stencil font-bold uppercase tracking-[0.15em] text-white hover:bg-grom-olive-dark hover:border-grom-olive-light transition-colors shadow-lg"
+          >
+            <FileDown className="h-6 w-6 shrink-0" aria-hidden />
+            Скачать устав редакции №2 (DOCX)
+          </a>
+          <p className="mt-3 text-xs text-stone-500 text-center leading-relaxed">
+            Текст на странице — для ознакомления. При любых расхождениях ориентир — скачанный документ «Ustav-2.docx».
+          </p>
+        </div>
+
         {/* Preface */}
         <div className="mb-6 p-4 bg-grom-olive/10 border border-grom-olive/20 rounded-lg">
           <p className="text-stone-300 text-sm leading-relaxed">

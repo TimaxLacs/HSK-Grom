@@ -1,27 +1,23 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import Lightbox from '../components/Lightbox';
+import { asset } from '../utils/asset';
 
-const photos = [
-  '/team-winter.jpg',
-  '/team-forest.jpg',
-  '/team-cqb.jpg',
-  '/gallery-1.jpg',
-  '/gallery-2.jpg',
-  '/gallery-3.jpg',
-  '/gallery-4.jpg',
-];
+const photos = Array.from({ length: 11 }, (_, i) =>
+  asset(`/gallery/gallery-new-${String(i + 1).padStart(2, '0')}.png`)
+);
+
+const heroPhoto = photos[0];
 
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   return (
     <div className="bg-grom-bg pb-20">
-      {/* Header */}
       <section className="relative h-[40vh] md:h-[50vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-black/60 z-10" />
-        <div className="absolute inset-0 bg-[url('/gallery-2.jpg')] bg-cover bg-center opacity-70 animate-kenburns" />
-        
+        <div className="absolute inset-0 bg-cover bg-center opacity-70 animate-kenburns" style={{backgroundImage: `url(${heroPhoto})`}} />
+
         <div className="relative z-20 text-center px-4">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
@@ -40,11 +36,10 @@ const Gallery = () => {
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-30">
-        
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
           {photos.map((src, idx) => (
             <motion.div 
-              key={idx}
+              key={src}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ delay: idx * 0.05 }}
@@ -53,7 +48,7 @@ const Gallery = () => {
             >
               <img 
                 src={src} 
-                alt={`Gallery ${idx}`} 
+                alt={`ЧСК «Гром», фото ${idx + 1}`}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
@@ -64,7 +59,6 @@ const Gallery = () => {
             </motion.div>
           ))}
         </div>
-
       </div>
 
       <Lightbox 
