@@ -7,7 +7,7 @@ export type Season = 'winter' | 'demi';
  * null — по календарю: зима с 1 декабря по 1 марта, иначе демисезон.
  * 'winter' или 'demi' — всегда эта тема, пока значение не вернуть на null.
  */
-export const SEASON_OVERRIDE: Season | null = null;
+export const SEASON_OVERRIDE: Season | null = 'winter';
 
 /** Зима: с 1 декабря включительно до 1 марта не включая. */
 export function isWinterSeason(date: Date = new Date()): boolean {
