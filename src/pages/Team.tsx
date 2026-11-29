@@ -81,19 +81,6 @@ const Team = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 space-y-14">
         <section>
-          <SectionTitle>Штаб</SectionTitle>
-          <div className={`${squadPanelBoxClass} max-w-6xl mx-auto`}>
-            <div className="flex flex-wrap justify-center gap-8">
-              {teamStaffSlots.map(({ member, duty }) => (
-                <div key={member.callsign} className="w-full max-w-[280px]">
-                  <SoldierCard {...member} duty={duty} />
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section>
           <SectionTitle>Основной состав</SectionTitle>
 
           <div className={`${squadPanelBoxClass} max-w-6xl mx-auto`}>
@@ -116,6 +103,19 @@ const Team = () => {
                   </div>
                 );
               })}
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <SectionTitle>Штаб</SectionTitle>
+          <div className={`${squadPanelBoxClass} max-w-6xl mx-auto`}>
+            <div className="flex flex-wrap justify-center gap-8">
+              {teamStaffSlots.map(({ member, duty }) => (
+                <div key={member.callsign} className="w-full max-w-[280px]">
+                  <SoldierCard {...member} duty={duty} />
+                </div>
+              ))}
             </div>
           </div>
         </section>
