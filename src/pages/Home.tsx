@@ -6,7 +6,7 @@ import SoldierCard from '../components/SoldierCard';
 import { useLocation } from 'react-router-dom';
 import { asset } from '../utils/asset';
 import { resolveSeason, seasonAssets } from '../utils/season';
-import { commander, commanderSpecialtyHome, technician, homeSquads } from '../data/teamRoster';
+import { commander, commanderSpecialtyHome, homeSquads } from '../data/teamRoster';
 
 const Home = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -216,7 +216,7 @@ const Home = () => {
             </div>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-10 lg:gap-16 max-w-5xl mx-auto mb-14">
+          <div className="grid md:grid-cols-2 gap-10 lg:gap-16 max-w-5xl mx-auto">
             {homeSquads.map((squad) => (
               <motion.div
                 key={squad.title}
@@ -238,17 +238,6 @@ const Home = () => {
               </motion.div>
             ))}
           </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="flex flex-col items-center border-t border-stone-800/80 pt-12"
-          >
-            <div className="w-full max-w-xs">
-              <SoldierCard {...technician} duty="Техник" />
-            </div>
-          </motion.div>
         </div>
       </section>
 

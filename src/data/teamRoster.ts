@@ -148,41 +148,6 @@ export const homeSquads: {
 
 export const commanderSpecialtyHome = 'Штурмовик';
 
-export const teamSquad1Slots: TeamSlot[] = [
-  { member: commander, specialty: 'Штурмовик', duty: 'Командир' },
-  { member: squad1Sergeant, specialty: 'Штурмовик', duty: 'Старшина' },
-  { member: skinuha, specialty: 'Штурмовик' },
-  { member: shershen, specialty: 'Снайпер' },
-  { member: goblin, specialty: 'Пулемётчик' },
-  { member: ovod, specialty: 'Сапёр' },
-  { member: radar, specialty: 'Связист', duty: 'Замком' },
-];
-
-export const teamSquad2Slots: TeamSlot[] = [
-  { member: deputySquad2, specialty: 'Сапёр', duty: 'Замком' },
-  { member: demon, specialty: 'Гранатомётчик' },
-  { member: ryzhiy, specialty: 'Марксман', duty: 'Старшина' },
-];
-
-export const teamZvenoRowSpecialtyOrder: string[] = [
-  'Штурмовик',
-  'Пулемётчик',
-  'Гранатомётчик',
-  'Марксман',
-  'Снайпер',
-  'Сапёр',
-  'Связист',
-  'Медик',
-];
-
-export const teamReserveSlots: TeamSlot[] = [
-  { member: valka, specialty: 'Штурмовик' },
-  { member: muravey, specialty: 'Штурмовик 2-го звена' },
-  { member: molchun, specialty: 'Штурмовик' },
-  { member: ket, specialty: 'Медик' },
-  { member: narkoz, specialty: 'Медик' },
-];
-
 const recruitGekkon: TeamMember = {
   name: 'Юра Гейко',
   callsign: 'Геккон',
@@ -192,11 +157,6 @@ const recruitNota: TeamMember = {
   name: 'Иван Ковалда',
   callsign: 'Нота',
   image: asset('/avatars/nota.jpg'),
-};
-const recruitArmizonov: TeamMember = {
-  name: 'Артём Армизонов',
-  callsign: '',
-  image: '',
 };
 const recruitShchuka: TeamMember = {
   name: 'Олег Щукин',
@@ -214,13 +174,46 @@ const recruitFoma: TeamMember = {
   image: '',
 };
 
-/** Новобранцы: зелёная подпись на карточке — специальность и звено (если определено) */
-export const teamRecruitSlots: TeamSlot[] = [
-  { member: recruitGekkon, specialty: 'Связист 2-го звена' },
-  { member: veles, specialty: 'Гранатомётчик 1-го звена' },
-  { member: recruitNota, specialty: 'Снайпер 2-го звена' },
-  { member: recruitArmizonov, specialty: 'Штурмовик 2-го звена' },
-  { member: recruitShchuka, specialty: 'Марксман 2-го звена' },
-  { member: recruitDzhin, specialty: 'Штурмовик 1-го звена' },
-  { member: recruitFoma, specialty: 'Штурмовик 2-го звена' },
+/** Штаб: командир, военкор, техник */
+export const teamStaffSlots: TeamSlot[] = [
+  { member: commander, specialty: "Штурмовик", duty: "Командир" },
+  { member: valka, specialty: "Штурмовик", duty: "Военкор" },
+  { member: technician, specialty: "", duty: "Техник" },
 ];
+
+export const teamSquad1Slots: TeamSlot[] = [
+  { member: squad1Sergeant, specialty: "Штурмовик", duty: "Старшина" },
+  { member: skinuha, specialty: "Штурмовик" },
+  { member: recruitDzhin, specialty: "Штурмовик", duty: "Новобранец 1 звена" },
+  { member: shershen, specialty: "Снайпер" },
+  { member: goblin, specialty: "Пулемётчик" },
+  { member: veles, specialty: "Гранатомётчик", duty: "Новобранец 1 звена" },
+  { member: ovod, specialty: "Сапёр" },
+  { member: radar, specialty: "Связист", duty: "Замком" },
+  { member: narkoz, specialty: "Медик", duty: "Резерв 1 звена" },
+];
+
+export const teamSquad2Slots: TeamSlot[] = [
+  { member: recruitFoma, specialty: "Штурмовик", duty: "Новобранец 2 звена" },
+  { member: muravey, specialty: "Штурмовик", duty: "Резерв 2 звена" },
+  { member: molchun, specialty: "Штурмовик", duty: "Резерв 2 звена" },
+  { member: demon, specialty: "Гранатомётчик" },
+  { member: ryzhiy, specialty: "Марксман", duty: "Старшина" },
+  { member: recruitShchuka, specialty: "Марксман", duty: "Новобранец 2 звена" },
+  { member: recruitNota, specialty: "Снайпер", duty: "Новобранец 2 звена" },
+  { member: deputySquad2, specialty: "Сапёр", duty: "Замком" },
+  { member: recruitGekkon, specialty: "Связист", duty: "Новобранец 2 звена" },
+  { member: ket, specialty: "Медик", duty: "Резерв 2 звена" },
+];
+
+export const teamZvenoRowSpecialtyOrder: string[] = [
+  'Штурмовик',
+  'Пулемётчик',
+  'Гранатомётчик',
+  'Марксман',
+  'Снайпер',
+  'Сапёр',
+  'Связист',
+  'Медик',
+];
+
