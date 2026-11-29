@@ -39,12 +39,6 @@ export const deputySquad2: TeamMember = {
   image: asset('/avatars/gorizont3.png'),
 };
 
-export const shershen: TeamMember = {
-  name: 'Ярослав Цветков',
-  callsign: 'Шершень',
-  image: asset('/avatars/shershen2.png'),
-};
-
 export const narkoz: TeamMember = {
   name: 'Максим Полик',
   callsign: 'Наркоз',
@@ -184,26 +178,25 @@ export const teamStaffSlots: TeamSlot[] = [
 export const teamSquad1Slots: TeamSlot[] = [
   { member: squad1Sergeant, specialty: "Штурмовик", duty: "Старшина" },
   { member: skinuha, specialty: "Штурмовик" },
-  { member: recruitDzhin, specialty: "Штурмовик", duty: "Новобранец 1 звена" },
-  { member: shershen, specialty: "Снайпер" },
+  { member: recruitDzhin, specialty: "Штурмовик", duty: "Новобранец" },
   { member: goblin, specialty: "Пулемётчик" },
-  { member: veles, specialty: "Гранатомётчик", duty: "Новобранец 1 звена" },
+  { member: veles, specialty: "Гранатомётчик", duty: "Новобранец" },
   { member: ovod, specialty: "Сапёр" },
   { member: radar, specialty: "Связист", duty: "Замком" },
-  { member: narkoz, specialty: "Медик", duty: "Резерв 1 звена" },
+  { member: narkoz, specialty: "Медик", duty: "Резерв" },
 ];
 
 export const teamSquad2Slots: TeamSlot[] = [
-  { member: recruitFoma, specialty: "Штурмовик", duty: "Новобранец 2 звена" },
-  { member: muravey, specialty: "Штурмовик", duty: "Резерв 2 звена" },
-  { member: molchun, specialty: "Штурмовик", duty: "Резерв 2 звена" },
+  { member: recruitFoma, specialty: "Штурмовик", duty: "Новобранец" },
+  { member: muravey, specialty: "Штурмовик", duty: "Резерв" },
+  { member: molchun, specialty: "Штурмовик", duty: "Резерв" },
   { member: demon, specialty: "Гранатомётчик" },
   { member: ryzhiy, specialty: "Марксман", duty: "Старшина" },
-  { member: recruitShchuka, specialty: "Марксман", duty: "Новобранец 2 звена" },
-  { member: recruitNota, specialty: "Снайпер", duty: "Новобранец 2 звена" },
+  { member: recruitShchuka, specialty: "Марксман", duty: "Новобранец" },
+  { member: recruitNota, specialty: "Снайпер", duty: "Новобранец" },
   { member: deputySquad2, specialty: "Сапёр", duty: "Замком" },
-  { member: recruitGekkon, specialty: "Связист", duty: "Новобранец 2 звена" },
-  { member: ket, specialty: "Медик", duty: "Резерв 2 звена" },
+  { member: recruitGekkon, specialty: "Связист", duty: "Новобранец" },
+  { member: ket, specialty: "Медик", duty: "Резерв" },
 ];
 
 export const teamZvenoRowSpecialtyOrder: string[] = [
