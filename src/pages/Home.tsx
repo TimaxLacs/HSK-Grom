@@ -208,7 +208,7 @@ const Home = () => {
             className="flex justify-center mb-14"
           >
             <div className="w-full max-w-xs">
-              <SoldierCard {...commander} duty="Командир" specialty={commanderSpecialtyHome} />
+              <SoldierCard {...commander} duty="Командир команды" specialty={commanderSpecialtyHome} />
             </div>
           </motion.div>
 

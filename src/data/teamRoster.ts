@@ -170,7 +170,7 @@ const recruitFoma: TeamMember = {
 
 /** Штаб: командир, военкор, техник */
 export const teamStaffSlots: TeamSlot[] = [
-  { member: commander, specialty: "Штурмовик", duty: "Командир" },
+  { member: commander, specialty: "Штурмовик", duty: "Командир команды" },
   { member: valka, specialty: "Штурмовик", duty: "Военкор" },
   { member: technician, specialty: "", duty: "Техник" },
 ];
@@ -182,7 +182,7 @@ export const teamSquad1Slots: TeamSlot[] = [
   { member: goblin, specialty: "Пулемётчик" },
   { member: veles, specialty: "Гранатомётчик", duty: "Новобранец" },
   { member: ovod, specialty: "Сапёр" },
-  { member: radar, specialty: "Связист", duty: "Замком" },
+  { member: radar, specialty: "Связист", duty: "Заместитель командира" },
   { member: narkoz, specialty: "Медик", duty: "Резерв" },
 ];
 
@@ -194,7 +194,7 @@ export const teamSquad2Slots: TeamSlot[] = [
   { member: ryzhiy, specialty: "Марксман", duty: "Старшина" },
   { member: recruitShchuka, specialty: "Марксман", duty: "Новобранец" },
   { member: recruitNota, specialty: "Снайпер", duty: "Новобранец" },
-  { member: deputySquad2, specialty: "Сапёр", duty: "Замком" },
+  { member: deputySquad2, specialty: "Сапёр", duty: "Заместитель командира" },
   { member: recruitGekkon, specialty: "Связист", duty: "Новобранец" },
   { member: ket, specialty: "Медик", duty: "Резерв" },
 ];
