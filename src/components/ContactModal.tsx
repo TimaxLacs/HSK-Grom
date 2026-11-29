@@ -44,14 +44,18 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
                     {contact.phone}
                   </a>
                 )}
-                <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="text-xs text-grom-olive-light hover:underline block">
-                  {contact.social}
-                </a>
+                {contact.social && (
+                  <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="text-xs text-grom-olive-light hover:underline block">
+                    {contact.social}
+                  </a>
+                )}
               </div>
               <div className="flex space-x-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="p-2 bg-blue-600/20 text-blue-500 rounded-full hover:bg-blue-600 hover:text-white transition-colors">
-                  <MessageCircle size={18} />
-                </a>
+                {contact.social && (
+                  <a href={`https://${contact.social}`} target="_blank" rel="noopener noreferrer" className="p-2 bg-blue-600/20 text-blue-500 rounded-full hover:bg-blue-600 hover:text-white transition-colors">
+                    <MessageCircle size={18} />
+                  </a>
+                )}
                 {contact.phone && (
                   <a href={`tel:${contact.phone.replace(/[\s()-]/g, '')}`} className="p-2 bg-green-600/20 text-green-500 rounded-full hover:bg-green-600 hover:text-white transition-colors">
                     <Phone size={18} />

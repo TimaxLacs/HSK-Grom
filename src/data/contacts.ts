@@ -17,10 +17,9 @@ export const contacts = [
     image: asset('/avatars/gorizont3.png'),
   },
   {
-    role: 'Старшина',
-    name: 'Юрий Игнатев',
-    callsign: 'Матрос',
-    social: 'vk.ru/yuri_ignatiev',
-    image: asset('/avatars/matros.png'),
+    role: 'Замком',
+    name: 'Владимир Степанов',
+    callsign: 'Радар',
+    image: asset('/avatars/radar.png'),
   },
 ];
