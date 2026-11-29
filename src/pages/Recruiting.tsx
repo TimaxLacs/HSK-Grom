@@ -95,7 +95,7 @@ const Recruiting = () => {
             <div className="bg-grom-olive/10 p-6 rounded-lg border border-grom-olive/30">
               <h3 className="text-lg font-bold text-grom-olive-light mb-2">ВАЖНО</h3>
               <p className="text-sm text-stone-300">
-                Для бойцов действуют ограничения на единообразие снаряжения и форму по уставу команды.
+                Устав команды требует единообразия снаряжения и формы, поэтому выбор вооружения и экипировки ограничен. Подробности смотри в методичке и уставе.
               </p>
             </div>
           </div>
