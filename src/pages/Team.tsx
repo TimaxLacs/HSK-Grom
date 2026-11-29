@@ -34,7 +34,7 @@ const EmptyRolePlaceholder = () => (
     className="w-full max-w-[280px] mx-auto rounded-lg overflow-hidden border border-dashed border-stone-600 bg-stone-900/50 aspect-[3/4] flex items-center justify-center"
     aria-hidden
   >
-    <span className="text-stone-600 text-6xl font-stencil leading-none select-none">?</span>
+    <img src={asset('/avatars/placeholder.jpg')} alt="" className="w-full h-full object-cover" />
   </div>
 );
 

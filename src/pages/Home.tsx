@@ -178,8 +178,8 @@ const Home = () => {
             >
               <div className="relative z-10 rounded-lg overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src={asset('/about-side.png')} 
-                  alt="Снаряжение команды" 
+                  src={asset('/about-side.jpg')} 
+                  alt="Команда ЧСК «Гром»" 
                   className="w-full h-auto object-cover"
                 />
               </div>

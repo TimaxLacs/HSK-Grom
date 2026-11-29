@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../utils/asset';
 
 interface SoldierProps {
   name: string;
@@ -14,17 +15,11 @@ const SoldierCard: React.FC<SoldierProps> = ({ name, callsign, image, duty, spec
   return (
     <div className="group relative bg-stone-900 rounded-lg overflow-hidden border border-stone-800 hover:border-grom-olive/50 transition-colors duration-300">
       <div className="aspect-[3/4] overflow-hidden">
-        {image ? (
-          <img 
-            src={image} 
-            alt={name} 
-            className="w-full h-full object-cover"
-          />
-        ) : (
-          <div className="w-full h-full bg-stone-800 flex items-center justify-center">
-            <span className="text-stone-600 text-5xl">?</span>
-          </div>
-        )}
+        <img
+          src={image || asset('/avatars/placeholder.jpg')}
+          alt={name}
+          className="w-full h-full object-cover"
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-grom-bg via-transparent to-transparent opacity-90" />
       </div>
       
