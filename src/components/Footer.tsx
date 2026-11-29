@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Instagram, Twitter, Linkedin, Github, Mail, Phone, MapPin } from 'lucide-react';
+import { Linkedin, Github, Mail, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
@@ -15,17 +15,6 @@ const Footer = () => {
             <p className="text-stone-400 text-sm max-w-xs">
               Символ команды — звезда и 5 её сторон, обозначающих: верность, решительность, организованность, инициативность и требовательность.
             </p>
-            <div className="flex space-x-4">
-              <a href="#" className="text-stone-400 hover:text-grom-olive-light transition-colors">
-                <Facebook size={20} />
-              </a>
-              <a href="#" className="text-stone-400 hover:text-grom-olive-light transition-colors">
-                <Instagram size={20} />
-              </a>
-              <a href="#" className="text-stone-400 hover:text-grom-olive-light transition-colors">
-                <Twitter size={20} />
-              </a>
-            </div>
           </div>
 
           {/* Quick Links */}
