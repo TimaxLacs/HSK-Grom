@@ -20,6 +20,7 @@ export const contacts = [
     role: 'Замком',
     name: 'Владимир Степанов',
     callsign: 'Радар',
+    social: 'vk.ru/mylittleworldistheworst',
     image: asset('/avatars/radar.png'),
   },
 ];
