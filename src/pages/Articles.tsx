@@ -97,7 +97,7 @@ const articles: Article[] = [
     id: 4,
     title: 'Тактическая медицина',
     date: '14 мая 2026',
-    author: 'Лихо',
+    author: 'Наркоз',
     image: asset('/articles/article-medic.png'),
     preview: 'Алгоритмы «КУЛАК БАРИН» и «MARCH PAWS».',
     content: `Алгоритмы «КУЛАК БАРИН» и «MARCH PAWS»
@@ -153,7 +153,7 @@ A/A — антибиотик (antibiotics)
     id: 6,
     title: 'Инженерная подготовка',
     date: '14 мая 2026',
-    author: 'Лихо',
+    author: 'Горизонт',
     image: asset('/articles/article-inzhen.png'),
     preview: 'Как действовать при обнаружении растяжки и что учитывать при обезвреживании.',
     content: `Как разминировать растяжку
@@ -210,7 +210,7 @@ A/A — антибиотик (antibiotics)
     id: 8,
     title: 'Связь',
     date: '14 мая 2026',
-    author: 'Лихо',
+    author: 'Геккон',
     image: asset('/articles/article-svyaz.png'),
     preview: 'Что такое радиовынос и на что обратить внимание при изготовлении.',
     content: `Что такое радиовынос

@@ -42,7 +42,7 @@ const Footer = () => {
               </span>
               <span className="flex items-center space-x-2">
                 <MapPin size={16} className="text-grom-olive-light" />
-                <span>г. Санкт-Петербург</span>
+                <span>г. Санкт-Петербург, г. Гатчина</span>
               </span>
             </div>
           </div>
