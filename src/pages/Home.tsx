@@ -105,11 +105,7 @@ const Home = () => {
           <img
             src={banner}
             alt="Сезонный баннер ЧСК «Гром»"
-            className={
-              season === 'winter'
-                ? 'h-auto w-full origin-center scale-[1.14] object-contain'
-                : 'h-auto w-full object-contain'
-            }
+            className="h-auto w-full object-contain"
           />
         </motion.div>
       </section>
@@ -178,8 +174,8 @@ const Home = () => {
             >
               <div className="relative z-10 rounded-lg overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src={asset('/about-side.jpg')} 
-                  alt="Команда ЧСК «Гром»" 
+                  src={asset('/about-side.png')} 
+                  alt="Снаряжение команды" 
                   className="w-full h-auto object-cover"
                 />
               </div>
