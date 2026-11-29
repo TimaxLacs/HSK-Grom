@@ -20,14 +20,14 @@ const Recruiting = () => {
     <div className="bg-grom-bg pb-20">
       {/* Header */}
       <section className="relative h-[40vh] md:h-[50vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-black/70 z-10" />
+        <div className="absolute inset-0 bg-[#bbbbbb]/85 z-10" />
         <div className="absolute inset-0 bg-cover bg-center opacity-70 animate-kenburns" style={{backgroundImage: `url(${asset('/page-hero.jpg')})`}} />
         
         <div className="relative z-20 text-center px-4">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-7xl font-bold font-stencil tracking-wider text-white mb-4 drop-shadow-2xl [text-shadow:0_2px_14px_rgb(0_0_0/0.9)]"
+            className="text-5xl md:text-7xl font-bold font-stencil tracking-wider text-stone-900 mb-4 [text-shadow:0_1px_10px_rgb(255_255_255/0.6)]"
           >
             РЕКРУТИНГ
           </motion.h1>
@@ -40,26 +40,8 @@ const Recruiting = () => {
         </div>
       </section>
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-30">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 relative z-30">
         
-        {/* Intro */}
-        <div className="bg-stone-900 rounded-lg p-8 shadow-2xl border border-stone-800 mb-12">
-          <h2 className="text-2xl font-bold font-stencil text-white mb-4">ВСТУПЛЕНИЕ В ЧСК «ГРОМ»</h2>
-          <p className="text-stone-300 leading-relaxed mb-4">
-            Мы постоянно ищем новых бойцов, готовых стать частью нашего коллектива. 
-            Если ты ищешь серьёзный подход к страйкболу, регулярные тренировки и настоящую командную игру — тебе к нам.
-          </p>
-          <p className="text-stone-300 leading-relaxed mb-4">
-            Помимо проведения игр и тренировок, в группе команды размещаются учебные материалы по: огневой, инженерной, тактической, медицинской подготовкам, а также основы ориентирования и военная топография в целом.
-          </p>
-          <p className="text-stone-300 leading-relaxed mb-4">
-            С целью поддержания дисциплины и сплочения команды, бойцы используют единообразное снаряжение и носят экипировку в расцветке «мультикам».
-          </p>
-          <p className="text-stone-300 leading-relaxed">
-            Помимо этого, в команде действует приоритет специальностей, занимаемых бойцами основного состава.
-          </p>
-        </div>
-
         {/* Requirements */}
         <div className="grid md:grid-cols-2 gap-8 mb-16">
           <div className="bg-stone-900/50 p-6 rounded-lg border-l-4 border-grom-olive">
@@ -88,14 +70,14 @@ const Recruiting = () => {
                 За это время мы смотрим на твою адекватность, посещаемость и обучаемость.
               </p>
               <p className="text-stone-400 text-sm">
-                В этот период ты можешь использовать прокатное снаряжение или минимальный свой комплект.
+                В этот период ты можешь использовать арендное снаряжение или минимальный свой комплект.
               </p>
             </div>
 
             <div className="bg-grom-olive/10 p-6 rounded-lg border border-grom-olive/30">
               <h3 className="text-lg font-bold text-grom-olive-light mb-2">ВАЖНО</h3>
               <p className="text-sm text-stone-300">
-                Устав команды требует единообразия снаряжения и формы, поэтому выбор вооружения и экипировки ограничен.
+                Мы не моделируем собирательный образ спецподразделений. Однако присутствуют ограничения на выбор вооружения и снаряжения по уставу.
               </p>
             </div>
           </div>

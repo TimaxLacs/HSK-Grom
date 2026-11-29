@@ -15,14 +15,14 @@ const Gallery = () => {
   return (
     <div className="bg-grom-bg pb-20">
       <section className="relative h-[40vh] md:h-[50vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-black/70 z-10" />
+        <div className="absolute inset-0 bg-[#bbbbbb]/85 z-10" />
         <div className="absolute inset-0 bg-cover bg-center opacity-70 animate-kenburns" style={{backgroundImage: `url(${asset('/page-hero.jpg')})`}} />
 
         <div className="relative z-20 text-center px-4">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-7xl font-bold font-stencil tracking-wider text-white mb-4 drop-shadow-2xl [text-shadow:0_2px_14px_rgb(0_0_0/0.9)]"
+            className="text-5xl md:text-7xl font-bold font-stencil tracking-wider text-stone-900 mb-4 [text-shadow:0_1px_10px_rgb(255_255_255/0.6)]"
           >
             ГАЛЕРЕЯ
           </motion.h1>
