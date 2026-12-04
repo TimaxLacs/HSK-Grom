@@ -150,12 +150,17 @@ const recruitGekkon: TeamMember = {
 const recruitNota: TeamMember = {
   name: 'Иван Ковалда',
   callsign: 'Нота',
-  image: asset('/avatars/nota.jpg'),
+  image: asset('/avatars/nota2.jpg'),
+};
+const recruitSamurai: TeamMember = {
+  name: 'Александр Алексеевич',
+  callsign: 'Самурай',
+  image: asset('/avatars/samurai.jpg'),
 };
 const recruitShchuka: TeamMember = {
   name: 'Олег Щукин',
   callsign: 'Щука',
-  image: '',
+  image: asset('/avatars/shchuka.jpg'),
 };
 const recruitDzhin: TeamMember = {
   name: 'Сергей Мицкевич',
@@ -179,6 +184,7 @@ export const teamSquad1Slots: TeamSlot[] = [
   { member: squad1Sergeant, specialty: "Марксман", duty: "Старшина" },
   { member: skinuha, specialty: "Штурмовик" },
   { member: recruitDzhin, specialty: "Штурмовик", duty: "Новобранец" },
+  { member: recruitSamurai, specialty: "Штурмовик", duty: "Новобранец" },
   { member: goblin, specialty: "Пулемётчик" },
   { member: veles, specialty: "Гранатомётчик", duty: "Новобранец" },
   { member: ovod, specialty: "Сапёр" },
