@@ -59,12 +59,6 @@ export const goblin: TeamMember = {
   image: asset('/avatars/goblin.png'),
 };
 
-export const muravey: TeamMember = {
-  name: 'Денис Боровков',
-  callsign: 'Муравей',
-  image: asset('/avatars/muravey.png'),
-};
-
 export const demon: TeamMember = {
   name: 'Дмитрий Бойцов',
   callsign: 'Демон',
@@ -86,6 +80,12 @@ export const molchun: TeamMember = {
 };
 
 export const radioman = molchun;
+
+export const shuga: TeamMember = {
+  name: 'Алексей Борис',
+  callsign: 'Шуга',
+  image: asset('/avatars/shuga2.png'),
+};
 
 export const skinuha: TeamMember = {
   name: 'Виктория Сергеева',
@@ -162,11 +162,6 @@ const recruitShchuka: TeamMember = {
   callsign: 'Щука',
   image: asset('/avatars/shchuka.jpg'),
 };
-const recruitDzhin: TeamMember = {
-  name: 'Сергей Мицкевич',
-  callsign: 'Джин',
-  image: '',
-};
 const recruitFoma: TeamMember = {
   name: 'Иван Казьмиров',
   callsign: 'Фома',
@@ -183,7 +178,6 @@ export const teamStaffSlots: TeamSlot[] = [
 export const teamSquad1Slots: TeamSlot[] = [
   { member: squad1Sergeant, specialty: "Марксман", duty: "Старшина" },
   { member: skinuha, specialty: "Штурмовик" },
-  { member: recruitDzhin, specialty: "Штурмовик", duty: "Новобранец" },
   { member: recruitSamurai, specialty: "Штурмовик", duty: "Новобранец" },
   { member: goblin, specialty: "Пулемётчик" },
   { member: veles, specialty: "Гранатомётчик", duty: "Новобранец" },
@@ -193,8 +187,8 @@ export const teamSquad1Slots: TeamSlot[] = [
 ];
 
 export const teamSquad2Slots: TeamSlot[] = [
+  { member: shuga, specialty: "Штурмовик" },
   { member: recruitFoma, specialty: "Штурмовик", duty: "Новобранец" },
-  { member: muravey, specialty: "Штурмовик", duty: "Резерв" },
   { member: molchun, specialty: "Штурмовик", duty: "Резерв" },
   { member: demon, specialty: "Гранатомётчик" },
   { member: ryzhiy, specialty: "Марксман", duty: "Старшина" },
