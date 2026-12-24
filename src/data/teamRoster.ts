@@ -127,7 +127,7 @@ export const homeSquads: {
   {
     title: '1 звено',
     rows: [
-      { duty: 'Заместитель командира', member: radar, specialty: 'Связист' },
+      { duty: 'Заместитель командира', member: radar, specialty: 'Марксман' },
       { duty: 'Старшина', member: squad1Sergeant, specialty: 'Штурмовик' },
     ],
   },
@@ -182,7 +182,7 @@ export const teamSquad1Slots: TeamSlot[] = [
   { member: goblin, specialty: "Пулемётчик" },
   { member: veles, specialty: "Гранатомётчик" },
   { member: ovod, specialty: "Сапёр" },
-  { member: radar, specialty: "Связист", duty: "Заместитель командира" },
+  { member: radar, specialty: "Марксман", duty: "Заместитель командира" },
   { member: narkoz, specialty: "Медик", duty: "Резерв" },
 ];
 
