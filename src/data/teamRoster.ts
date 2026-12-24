@@ -128,7 +128,7 @@ export const homeSquads: {
     title: '1 звено',
     rows: [
       { duty: 'Заместитель командира', member: radar, specialty: 'Связист' },
-      { duty: 'Старшина', member: squad1Sergeant, specialty: 'Марксман' },
+      { duty: 'Старшина', member: squad1Sergeant, specialty: 'Штурмовик' },
     ],
   },
   {
@@ -153,7 +153,7 @@ const recruitNota: TeamMember = {
   image: asset('/avatars/nota2.jpg'),
 };
 const recruitSamurai: TeamMember = {
-  name: 'Александр Алексеевич',
+  name: 'Александр Семиколенных',
   callsign: 'Самурай',
   image: asset('/avatars/samurai.jpg'),
 };
@@ -165,7 +165,7 @@ const recruitShchuka: TeamMember = {
 const recruitFoma: TeamMember = {
   name: 'Иван Казьмиров',
   callsign: 'Фома',
-  image: '',
+  image: asset('/avatars/foma.jpg'),
 };
 
 /** Штаб: командир, военкор, техник */
@@ -176,11 +176,11 @@ export const teamStaffSlots: TeamSlot[] = [
 ];
 
 export const teamSquad1Slots: TeamSlot[] = [
-  { member: squad1Sergeant, specialty: "Марксман", duty: "Старшина" },
+  { member: squad1Sergeant, specialty: "Штурмовик", duty: "Старшина" },
   { member: skinuha, specialty: "Штурмовик" },
   { member: recruitSamurai, specialty: "Штурмовик", duty: "Новобранец" },
   { member: goblin, specialty: "Пулемётчик" },
-  { member: veles, specialty: "Гранатомётчик", duty: "Новобранец" },
+  { member: veles, specialty: "Гранатомётчик" },
   { member: ovod, specialty: "Сапёр" },
   { member: radar, specialty: "Связист", duty: "Заместитель командира" },
   { member: narkoz, specialty: "Медик", duty: "Резерв" },
@@ -188,14 +188,14 @@ export const teamSquad1Slots: TeamSlot[] = [
 
 export const teamSquad2Slots: TeamSlot[] = [
   { member: shuga, specialty: "Штурмовик" },
-  { member: recruitFoma, specialty: "Штурмовик", duty: "Новобранец" },
+  { member: recruitFoma, specialty: "Марксман", duty: "Новобранец" },
   { member: molchun, specialty: "Штурмовик", duty: "Резерв" },
   { member: demon, specialty: "Гранатомётчик" },
   { member: ryzhiy, specialty: "Марксман", duty: "Старшина" },
-  { member: recruitShchuka, specialty: "Марксман", duty: "Новобранец" },
-  { member: recruitNota, specialty: "Снайпер", duty: "Новобранец" },
+  { member: recruitShchuka, specialty: "Штурмовик", duty: "Новобранец" },
+  { member: recruitNota, specialty: "Штурмовик" },
   { member: deputySquad2, specialty: "Сапёр", duty: "Заместитель командира" },
-  { member: recruitGekkon, specialty: "Связист", duty: "Новобранец" },
+  { member: recruitGekkon, specialty: "Связист" },
   { member: ket, specialty: "Медик", duty: "Резерв" },
 ];
 
