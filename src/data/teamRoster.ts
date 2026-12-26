@@ -148,7 +148,7 @@ const recruitGekkon: TeamMember = {
   image: asset('/avatars/gekkon.png'),
 };
 const recruitNota: TeamMember = {
-  name: 'Иван Ковалда',
+  name: 'Иван Ковалдов',
   callsign: 'Нота',
   image: asset('/avatars/nota2.jpg'),
 };
